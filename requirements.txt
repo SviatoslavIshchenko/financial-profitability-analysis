@@ -1,8 +1,18 @@
-pandas
-numpy
-matplotlib
-seaborn
-scipy
-statsmodels
-scikit-learn
+# Financial Profitability Analysis
+# Python environment: 3.13.18
+
+# Data manipulation and numerical computing
+pandas==2.2.3
+numpy==2.4.6
+
+# Data visualization
+matplotlib==3.10.0
+seaborn==0.13.2
+
+# Statistical analysis and econometric modeling
+scipy==1.16.3
+statsmodels==0.15.0
+scikit-learn==1.6.1
+
+# Local notebook environment
 jupyter
