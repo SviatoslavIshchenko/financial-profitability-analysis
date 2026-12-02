@@ -222,5 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Original dataset - redistribution rights unverified
-business_financial_data.csv
+
